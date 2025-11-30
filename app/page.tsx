@@ -170,67 +170,67 @@ export default function Home() {
 
       {/* Landing Section - Show when no data */}
       {data.length === 0 && (
-        <div className="max-w-6xl mx-auto px-4 py-20">
-          <div className="text-center mb-16">
-            <h2 className="text-5xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+          <div className="text-center mb-12 sm:mb-16">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-4 sm:mb-6 leading-tight px-2">
               Transform Your Leads Into
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">
                 Conversations
               </span>
             </h2>
-            <p className="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+            <p className="text-base sm:text-lg md:text-xl text-gray-300 mb-6 sm:mb-8 max-w-3xl mx-auto px-4">
               Upload Excel files, convert to CSV, and connect with your leads via WhatsApp and calls - all in one place. Fast, secure, and 100% client-side.
             </p>
           </div>
 
           {/* Features Grid */}
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
-            <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 hover:bg-white/15 transition-all">
-              <div className="w-14 h-14 bg-blue-500/30 rounded-xl flex items-center justify-center mb-4">
-                <svg className="w-8 h-8 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 mb-12 sm:mb-16 px-2">
+            <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 sm:p-8 border border-white/20 hover:bg-white/15 transition-all">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 bg-blue-500/30 rounded-xl flex items-center justify-center mb-4">
+                <svg className="w-6 h-6 sm:w-8 sm:h-8 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold text-white mb-2">Upload & Convert</h3>
-              <p className="text-gray-300">
+              <h3 className="text-lg sm:text-xl font-bold text-white mb-2">Upload & Convert</h3>
+              <p className="text-sm sm:text-base text-gray-300">
                 Instantly convert Excel files to CSV format with automatic data parsing
               </p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 hover:bg-white/15 transition-all">
-              <div className="w-14 h-14 bg-green-500/30 rounded-xl flex items-center justify-center mb-4">
-                <svg className="w-8 h-8 text-green-300" fill="currentColor" viewBox="0 0 24 24">
+            <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 sm:p-8 border border-white/20 hover:bg-white/15 transition-all">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 bg-green-500/30 rounded-xl flex items-center justify-center mb-4">
+                <svg className="w-6 h-6 sm:w-8 sm:h-8 text-green-300" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold text-white mb-2">WhatsApp Ready</h3>
-              <p className="text-gray-300">
+              <h3 className="text-lg sm:text-xl font-bold text-white mb-2">WhatsApp Ready</h3>
+              <p className="text-sm sm:text-base text-gray-300">
                 Send personalized messages directly to WhatsApp with pre-filled text
               </p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 hover:bg-white/15 transition-all">
-              <div className="w-14 h-14 bg-purple-500/30 rounded-xl flex items-center justify-center mb-4">
-                <svg className="w-8 h-8 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 sm:p-8 border border-white/20 hover:bg-white/15 transition-all sm:col-span-2 md:col-span-1">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 bg-purple-500/30 rounded-xl flex items-center justify-center mb-4">
+                <svg className="w-6 h-6 sm:w-8 sm:h-8 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold text-white mb-2">100% Secure</h3>
-              <p className="text-gray-300">
+              <h3 className="text-lg sm:text-xl font-bold text-white mb-2">100% Secure</h3>
+              <p className="text-sm sm:text-base text-gray-300">
                 All processing happens in your browser. Your data never leaves your device
               </p>
             </div>
           </div>
 
           {/* Upload Card */}
-          <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-12 border-2 border-white/20 shadow-2xl">
+          <div className="bg-white/10 backdrop-blur-lg rounded-2xl sm:rounded-3xl p-8 sm:p-12 border-2 border-white/20 shadow-2xl mx-2">
             <label
               htmlFor="file-upload"
               className="flex flex-col items-center justify-center cursor-pointer group"
             >
-              <div className="w-24 h-24 bg-blue-500/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-blue-500/30 transition-all group-hover:scale-110">
+              <div className="w-20 h-20 sm:w-24 sm:h-24 bg-blue-500/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-blue-500/30 transition-all group-hover:scale-110">
                 <svg
-                  className="w-12 h-12 text-blue-300"
+                  className="w-10 h-10 sm:w-12 sm:h-12 text-blue-300"
                   stroke="currentColor"
                   fill="none"
                   viewBox="0 0 48 48"
@@ -244,13 +244,13 @@ export default function Home() {
                   />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
+              <h3 className="text-xl sm:text-2xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors text-center">
                 {fileName || 'Upload Your Excel File'}
               </h3>
-              <p className="text-gray-300 mb-4">
+              <p className="text-sm sm:text-base text-gray-300 mb-4 text-center">
                 Supports .xlsx, .xls, .csv files
               </p>
-              <div className="px-8 py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-full font-semibold group-hover:shadow-lg group-hover:shadow-blue-500/50 transition-all">
+              <div className="px-6 sm:px-8 py-2.5 sm:py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-full font-semibold group-hover:shadow-lg group-hover:shadow-blue-500/50 transition-all text-sm sm:text-base">
                 Choose File
               </div>
               <input
@@ -265,30 +265,30 @@ export default function Home() {
           </div>
 
           {/* Trust Badges */}
-          <div className="flex flex-wrap justify-center items-center gap-8 mt-16 text-gray-400">
+          <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-8 mt-12 sm:mt-16 text-gray-400 px-4">
             <div className="flex items-center gap-2">
-              <svg className="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+              <svg className="w-4 h-4 sm:w-5 sm:h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
               </svg>
-              <span className="text-sm">No Server Upload</span>
+              <span className="text-xs sm:text-sm">No Server Upload</span>
             </div>
             <div className="flex items-center gap-2">
-              <svg className="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+              <svg className="w-4 h-4 sm:w-5 sm:h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
               </svg>
-              <span className="text-sm">Privacy First</span>
+              <span className="text-xs sm:text-sm">Privacy First</span>
             </div>
             <div className="flex items-center gap-2">
-              <svg className="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+              <svg className="w-4 h-4 sm:w-5 sm:h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
               </svg>
-              <span className="text-sm">Instant Processing</span>
+              <span className="text-xs sm:text-sm">Instant Processing</span>
             </div>
             <div className="flex items-center gap-2">
-              <svg className="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+              <svg className="w-4 h-4 sm:w-5 sm:h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
               </svg>
-              <span className="text-sm">Free Forever</span>
+              <span className="text-xs sm:text-sm">Free Forever</span>
             </div>
           </div>
         </div>
@@ -296,73 +296,73 @@ export default function Home() {
 
       {/* Action Bar - Show when data is loaded */}
       {data.length > 0 && (
-        <div className="max-w-7xl mx-auto px-4 py-6">
-          <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20">
-            <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-              <div className="flex items-center gap-4 text-white">
-                <div className="bg-blue-500/30 px-4 py-2 rounded-lg border border-blue-400/50">
-                  <span className="text-sm font-semibold">{fileName}</span>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6">
+          <div className="bg-white/10 backdrop-blur-lg rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-white/20">
+            <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4 text-white w-full lg:w-auto">
+                <div className="bg-blue-500/30 px-3 sm:px-4 py-2 rounded-lg border border-blue-400/50 w-full sm:w-auto">
+                  <span className="text-xs sm:text-sm font-semibold truncate block">{fileName}</span>
                 </div>
-                <div className="text-sm">
+                <div className="text-xs sm:text-sm">
                   <strong>{data.length}</strong> rows × <strong>{headers.length}</strong> columns
                   {phoneColumn && (
-                    <span className="ml-3 text-blue-300">
+                    <span className="ml-2 sm:ml-3 text-blue-300">
                       📞 {phoneColumn}
                     </span>
                   )}
                 </div>
               </div>
               
-              <div className="flex gap-3">
+              <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 w-full lg:w-auto">
                 <button
                   onClick={downloadCSV}
-                  className="px-6 py-3 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-xl hover:shadow-lg hover:shadow-green-500/50 font-semibold flex items-center gap-2 transition-all hover:scale-105"
+                  className="px-4 sm:px-6 py-2.5 sm:py-3 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-xl hover:shadow-lg hover:shadow-green-500/50 font-semibold flex items-center justify-center gap-2 transition-all hover:scale-105 text-sm sm:text-base"
                 >
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                   </svg>
-                  Download CSV
+                  <span className="hidden sm:inline">Download CSV</span>
+                  <span className="sm:hidden">Download</span>
                 </button>
                 <button
                   onClick={resetData}
-                  className="px-6 py-3 bg-white/10 text-white border border-white/30 rounded-xl hover:bg-white/20 font-semibold flex items-center gap-2 transition-all"
+                  className="px-4 sm:px-6 py-2.5 sm:py-3 bg-white/10 text-white border border-white/30 rounded-xl hover:bg-white/20 font-semibold flex items-center justify-center gap-2 transition-all text-sm sm:text-base"
                 >
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
                   </svg>
-                  New Upload
+                  <span className="hidden sm:inline">New Upload</span>
+                  <span className="sm:hidden">New</span>
                 </button>
               </div>
             </div>
           </div>
         </div>
-      )}
-
       {/* Table Section */}
       {data.length > 0 && (
-        <div className="max-w-7xl mx-auto px-4 pb-8">
-          <div className="bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl overflow-hidden border border-gray-200">
+        <div className="max-w-7xl mx-auto px-2 sm:px-4 lg:px-8 pb-8">
+          <div className="bg-white/95 backdrop-blur-sm rounded-xl sm:rounded-2xl shadow-2xl overflow-hidden border border-gray-200">
             <div className="overflow-x-auto">
-              <table className="w-full">
+              <table className="w-full min-w-[640px]">
                 <thead className="bg-gradient-to-r from-slate-800 via-blue-900 to-slate-800 text-white">
                   <tr>
-                    <th className="px-4 py-4 text-left text-xs font-bold uppercase tracking-wider sticky left-0 bg-slate-800 z-10">
+                    <th className="px-2 sm:px-4 py-3 sm:py-4 text-left text-xs font-bold uppercase tracking-wider">
                       #
                     </th>
                     {tableHeaders.map((header) => (
                       <th
                         key={header}
-                        className="px-4 py-4 text-left text-xs font-bold uppercase tracking-wider whitespace-nowrap"
+                        className="px-2 sm:px-4 py-3 sm:py-4 text-left text-xs font-bold uppercase tracking-wider whitespace-nowrap"
                       >
                         {header}
                       </th>
                     ))}
                     {phoneColumn && (
                       <>
-                        <th className="px-4 py-4 text-left text-xs font-bold uppercase tracking-wider min-w-[250px]">
+                        <th className="px-2 sm:px-4 py-3 sm:py-4 text-left text-xs font-bold uppercase tracking-wider min-w-[200px] sm:min-w-[250px]">
                           💬 Message
                         </th>
-                        <th className="px-4 py-4 text-center text-xs font-bold uppercase tracking-wider min-w-[200px] sticky right-0 bg-slate-800 z-10">
+                        <th className="px-2 sm:px-4 py-3 sm:py-4 text-center text-xs font-bold uppercase tracking-wider min-w-[160px] sm:min-w-[200px]">
                           ⚡ Actions
                         </th>
                       </>
@@ -375,13 +375,13 @@ export default function Home() {
                       key={rowIndex}
                       className="hover:bg-blue-50/50 transition-all group"
                     >
-                      <td className="px-4 py-4 text-sm font-bold text-blue-600 sticky left-0 bg-white group-hover:bg-blue-50/50 z-10">
+                      <td className="px-2 sm:px-4 py-3 sm:py-4 text-xs sm:text-sm font-bold text-blue-600">
                         {rowIndex + 1}
                       </td>
                       {tableHeaders.map((header) => (
                         <td
                           key={header}
-                          className="px-4 py-4 text-sm text-gray-800 whitespace-nowrap"
+                          className="px-2 sm:px-4 py-3 sm:py-4 text-xs sm:text-sm text-gray-800 whitespace-nowrap"
                         >
                           {row[header] !== null && row[header] !== '' && row[header] !== undefined
                             ? String(row[header])
@@ -390,33 +390,33 @@ export default function Home() {
                       ))}
                       {phoneColumn && (
                         <>
-                          <td className="px-4 py-4">
+                          <td className="px-2 sm:px-4 py-3 sm:py-4">
                             <textarea
                               value={messages[rowIndex] || ''}
                               onChange={(e) => updateMessage(rowIndex, e.target.value)}
-                              placeholder="Type your message here..."
-                              className="w-full min-w-[230px] px-4 py-3 text-sm text-gray-900 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 resize-none transition-all bg-white shadow-sm placeholder:text-gray-400"
+                              placeholder="Type your message..."
+                              className="w-full min-w-[180px] sm:min-w-[230px] px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm text-gray-900 border-2 border-gray-200 rounded-lg sm:rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 resize-none transition-all bg-white shadow-sm placeholder:text-gray-400"
                               rows={2}
                             />
                           </td>
-                          <td className="px-4 py-4 sticky right-0 bg-white group-hover:bg-blue-50/50 z-10">
-                            <div className="flex items-center justify-center gap-2">
+                          <td className="px-2 sm:px-4 py-3 sm:py-4">
+                            <div className="flex flex-col sm:flex-row items-center justify-center gap-2">
                               <button
                                 onClick={() => handleWhatsApp(rowIndex)}
-                                className="px-5 py-2.5 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-xl hover:from-green-600 hover:to-green-700 shadow-md hover:shadow-lg hover:shadow-green-500/50 font-semibold text-sm flex items-center gap-2 transition-all hover:scale-105"
+                                className="w-full sm:w-auto px-3 sm:px-5 py-2 sm:py-2.5 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-lg sm:rounded-xl hover:from-green-600 hover:to-green-700 shadow-md hover:shadow-lg hover:shadow-green-500/50 font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all hover:scale-105"
                                 title="Send WhatsApp"
                               >
-                                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <svg className="w-3 h-3 sm:w-4 sm:h-4" fill="currentColor" viewBox="0 0 24 24">
                                   <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
                                 </svg>
                                 WhatsApp
                               </button>
                               <button
                                 onClick={() => handleCall(rowIndex)}
-                                className="px-5 py-2.5 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-xl hover:from-blue-600 hover:to-blue-700 shadow-md hover:shadow-lg hover:shadow-blue-500/50 font-semibold text-sm flex items-center gap-2 transition-all hover:scale-105"
+                                className="w-full sm:w-auto px-3 sm:px-5 py-2 sm:py-2.5 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-lg sm:rounded-xl hover:from-blue-600 hover:to-blue-700 shadow-md hover:shadow-lg hover:shadow-blue-500/50 font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all hover:scale-105"
                                 title="Make Call"
                               >
-                                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <svg className="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                                 </svg>
                                 Call
@@ -433,28 +433,30 @@ export default function Home() {
           </div>
         </div>
       )}
-
-
+        </div>
+      )}
       {/* Footer */}
-      <footer className="max-w-7xl mx-auto px-4 py-12 mt-16">
-        <div className="border-t border-white/20 pt-8">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-            <div>
-              <p className="text-white font-semibold">Lead Mapper</p>
-              <p className="text-gray-400 text-xs">Built with ❤️ for growth</p>
+      <footer className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 mt-12 sm:mt-16">
+        <div className="border-t border-white/20 pt-6 sm:pt-8">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6">
+            <div className="text-center sm:text-left">
+              <p className="text-white font-semibold text-base sm:text-lg">Lead Mapper</p>
+              <p className="text-gray-400 text-xs sm:text-sm">Built with ❤️ for growth</p>
             </div>
-            <div className="text-center md:text-right">
-              <p className="text-sm text-gray-300 flex items-center gap-2">
-                <svg className="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+            <div className="text-center sm:text-right">
+              <p className="text-xs sm:text-sm text-gray-300 flex items-center justify-center sm:justify-end gap-2 flex-wrap">
+                <svg className="w-4 h-4 sm:w-5 sm:h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clipRule="evenodd" />
                 </svg>
-                100% secure - All processing happens in your browser
+                <span>100% secure - All processing happens in your browser</span>
               </p>
               <p className="text-xs text-gray-400 mt-1">
                 Your data never leaves your device
               </p>
             </div>
           </div>
+        </div>
+      </footer>>
         </div>
       </footer>
     </main>
