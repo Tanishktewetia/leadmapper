@@ -1,0 +1,20 @@
+# Lead Mapper - Robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /node_modules/
+
+# Crawl-delay
+Crawl-delay: 0
+
+# Sitemap
+Sitemap: https://lead-mapper.vercel.app/sitemap.xml
+
+# Google Bot
+User-agent: Googlebot
+Allow: /
+
+# Bing Bot
+User-agent: Bingbot
+Allow: /
