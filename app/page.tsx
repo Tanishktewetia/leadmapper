@@ -37,12 +37,8 @@ export default function Home() {
           setHeaders(cols)
           setData(jsonData)
           
-          // Initialize messages for all rows
-          const initialMessages: { [key: number]: string } = {}
-          jsonData.forEach((_, index) => {
-            initialMessages[index] = 'Hello! I would like to connect with you.'
-          })
-          setMessages(initialMessages)
+          // Initialize empty messages for all rows
+          setMessages({})
         }
       } catch (error) {
         console.error('Error reading file:', error)
