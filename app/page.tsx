@@ -12,6 +12,7 @@ export default function Home() {
   const [headers, setHeaders] = useState<string[]>([])
   const [fileName, setFileName] = useState<string>('')
   const [messages, setMessages] = useState<{ [key: number]: string }>({})
+  const [startIndex, setStartIndex] = useState<number>(2)
   const fileInputRef = useRef<HTMLInputElement>(null)
 
   const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -307,6 +308,19 @@ export default function Home() {
                     </span>
                   )}
                 </div>
+                <div className="flex items-center gap-2 bg-slate-800/50 px-3 py-2 rounded-lg border border-slate-600">
+                  <label htmlFor="startIndex" className="text-xs sm:text-sm font-medium whitespace-nowrap">
+                    Start from:
+                  </label>
+                  <input
+                    id="startIndex"
+                    type="number"
+                    min="1"
+                    value={startIndex}
+                    onChange={(e) => setStartIndex(Math.max(1, parseInt(e.target.value) || 1))}
+                    className="w-16 px-2 py-1 text-xs sm:text-sm text-gray-900 bg-white border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                  />
+                </div>
               </div>
               
               <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 w-full lg:w-auto">
@@ -352,7 +366,12 @@ export default function Home() {
                         ⚡ Actions
                       </th>
                     )}
-                    {tableHeaders.map((header) => (
+                    {phoneColumn && (
+                      <th className="px-2 sm:px-4 py-3 sm:py-4 text-left text-xs font-bold uppercase tracking-wider whitespace-nowrap">
+                        {phoneColumn}
+                      </th>
+                    )}
+                    {tableHeaders.filter(header => header !== phoneColumn).map((header) => (
                       <th
                         key={header}
                         className="px-2 sm:px-4 py-3 sm:py-4 text-left text-xs font-bold uppercase tracking-wider whitespace-nowrap"
@@ -374,7 +393,7 @@ export default function Home() {
                       className="hover:bg-blue-50/50 transition-all group"
                     >
                       <td className="px-2 sm:px-4 py-3 sm:py-4 text-xs sm:text-sm font-bold text-blue-600">
-                        {rowIndex + 1}
+                        {rowIndex + startIndex}
                       </td>
                       {phoneColumn && (
                         <td className="px-2 sm:px-4 py-3 sm:py-4">
@@ -402,7 +421,14 @@ export default function Home() {
                           </div>
                         </td>
                       )}
-                      {tableHeaders.map((header) => (
+                      {phoneColumn && (
+                        <td className="px-2 sm:px-4 py-3 sm:py-4 text-xs sm:text-sm text-gray-800 whitespace-nowrap">
+                          {row[phoneColumn] !== null && row[phoneColumn] !== '' && row[phoneColumn] !== undefined
+                            ? String(row[phoneColumn])
+                            : <span className="text-gray-400 italic font-medium">N/A</span>}
+                        </td>
+                      )}
+                      {tableHeaders.filter(header => header !== phoneColumn).map((header) => (
                         <td
                           key={header}
                           className="px-2 sm:px-4 py-3 sm:py-4 text-xs sm:text-sm text-gray-800 whitespace-nowrap"
