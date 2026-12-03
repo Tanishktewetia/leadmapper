@@ -1,69 +1,42 @@
-# Lead Mapper - Excel to CSV Converter
+# LeadMapper
 
-A powerful Next.js application for converting Excel files to CSV and managing leads with WhatsApp and call integration.
+Turn an Excel or CSV lead list into a clean table in the browser, then reach each lead with one click on WhatsApp or a phone call. Files never leave the browser: there is no server upload and no database.
+
+**Live demo:** [leadmapper.vercel.app](https://leadmapper.vercel.app)
+
+## Why
+
+Small sales and outreach teams often get leads as spreadsheets. LeadMapper makes that sheet usable on a phone or laptop straight away: open the file, pick a lead, message them.
 
 ## Features
 
-- 📊 **Excel to CSV Conversion** - Upload and convert Excel files instantly (client-side only)
-- 📱 **WhatsApp Integration** - Send messages directly to phone numbers in your data
-- 📞 **Call Integration** - Quick dial functionality for phone numbers
-- 💬 **Custom Messages** - Pre-fill WhatsApp messages for each lead
-- 🎨 **Beautiful UI** - Responsive and professional design
-- ⚡ **Fast & Secure** - All processing happens in your browser
-- 🚀 **Vercel Ready** - Deploy instantly to Vercel
+- **Opens `.xlsx`, `.xls` and `.csv`** files, parsed client-side with SheetJS.
+- **Detects the phone column automatically** and normalizes the numbers.
+- **One-click WhatsApp** with a pre-filled custom message, and **one-click calls** (`tel:` links).
+- **Download as CSV** to export the cleaned sheet.
+- **Private by design.** Everything runs in the browser and nothing is sent to a server.
 
-## Getting Started
+## Tech stack
 
-### Installation
+Next.js 14 (App Router) · React 18 · TypeScript · Tailwind CSS · SheetJS (`xlsx`)
+
+## Run locally
 
 ```bash
 npm install
+npm run dev        # http://localhost:3000
 ```
 
-### Development
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-### Build
+Production build:
 
 ```bash
 npm run build
 npm start
 ```
 
-## Deployment
+## Deploy
 
-### Deploy to Vercel
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=YOUR_REPO_URL)
-
-Or use the Vercel CLI:
-
-```bash
-npm i -g vercel
-vercel
-```
-
-## Usage
-
-1. Click "Upload Excel File" to select an Excel file
-2. The file will be converted to CSV and displayed in a table
-3. For rows with phone numbers:
-   - Enter a custom message in the text area
-   - Click "WhatsApp" to open WhatsApp Web with the pre-filled message
-   - Click "Call" to dial the number
-
-## Technologies
-
-- Next.js 14
-- React 18
-- TypeScript
-- Tailwind CSS
-- XLSX (SheetJS)
+The repo is ready for Vercel: import it, keep the default Next.js settings and deploy. No environment variables are needed.
 
 ## License
 
