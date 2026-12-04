@@ -10,15 +10,20 @@ Small sales and outreach teams often get leads as spreadsheets. LeadMapper makes
 
 ## Features
 
-- **Opens `.xlsx`, `.xls` and `.csv`** files, parsed client-side with SheetJS.
-- **Detects the phone column automatically** and normalizes the numbers.
-- **One-click WhatsApp** with a pre-filled custom message, and **one-click calls** (`tel:` links).
-- **Download as CSV** to export the cleaned sheet.
+- **Opens `.xlsx`, `.xls`, `.ods` and `.csv` files**, parsed in the browser with SheetJS. Multi-tab workbooks get a sheet picker, and title rows above the headers are skipped.
+- **Finds the phone and name columns** from the headers and the values, and you can change them.
+- **Fixes phone numbers**: spaces, dashes, a leading `0` or `00`, missing country codes (you set the default), numbers Excel shows as `9.18E+11`, and cells with two numbers.
+- **One-tap WhatsApp and call buttons** for every lead. Write one message template with fields like `{{First name}}` or `{{City}}`, and edit it for a single lead if you need to.
+- **Tracks who you've contacted.** Leads are ticked off automatically when you message or call them. Filter by "To contact", "Contacted" or "No valid number", and search across every column.
+- **Keeps your progress** in the browser, so closing the tab doesn't lose your place.
+- **Export to CSV** with the cleaned number, status, contact time and message added.
 - **Private by design.** Everything runs in the browser and nothing is sent to a server.
 
 ## Tech stack
 
 Next.js 14 (App Router) · React 18 · TypeScript · Tailwind CSS · SheetJS (`xlsx`)
+
+The parsing and phone logic lives in `lib/`, the screens in `components/`.
 
 ## Run locally
 
