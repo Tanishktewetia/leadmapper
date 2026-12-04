@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Phone number cleanup</title>
+  <desc id="d">Five messy phone cells become WhatsApp-ready numbers: a country code is added, a leading zero is dropped, Excel's scientific notation is expanded, the first of two numbers is used, and text such as "call later" is flagged instead of guessed.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1013"/><stop offset="1" stop-color="#14181B"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" x2="1">
+      <stop offset="0" stop-color="#3FC495" stop-opacity="0"/><stop offset=".5" stop-color="#3FC495" stop-opacity=".22"/><stop offset="1" stop-color="#3FC495" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="420" rx="24"/></clipPath>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .o1 { opacity: 0; animation: o1 10s ease-out infinite; }
+      @keyframes o1 { 0%, 3% { opacity: 0; transform: translateX(-12px) } 7%, 90% { opacity: 1; transform: none } 96%, 100% { opacity: 0 } }
+      .o2 { opacity: 0; animation: o2 10s ease-out infinite; }
+      @keyframes o2 { 0%, 21% { opacity: 0; transform: translateX(-12px) } 25%, 90% { opacity: 1; transform: none } 96%, 100% { opacity: 0 } }
+      .o3 { opacity: 0; animation: o3 10s ease-out infinite; }
+      @keyframes o3 { 0%, 39% { opacity: 0; transform: translateX(-12px) } 43%, 90% { opacity: 1; transform: none } 96%, 100% { opacity: 0 } }
+      .o4 { opacity: 0; animation: o4 10s ease-out infinite; }
+      @keyframes o4 { 0%, 57% { opacity: 0; transform: translateX(-12px) } 61%, 90% { opacity: 1; transform: none } 96%, 100% { opacity: 0 } }
+      .o5 { opacity: 0; animation: o5 10s ease-out infinite; }
+      @keyframes o5 { 0%, 75% { opacity: 0; transform: translateX(-12px) } 79%, 90% { opacity: 1; transform: none } 96%, 100% { opacity: 0 } }
+      .sweep { animation: sweep 10s cubic-bezier(.6,0,.3,1) infinite; }
+      @keyframes sweep {
+        0% { transform: translateY(0) } 14% { transform: translateY(0) }
+        18%, 32% { transform: translateY(62px) }
+        36%, 50% { transform: translateY(124px) }
+        54%, 68% { transform: translateY(186px) }
+        72%, 100% { transform: translateY(248px) }
+      }
+      .flow { animation: flow 1s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -20 } }
+      @media (prefers-reduced-motion: reduce) { .o1, .o2, .o3, .o4, .o5 { animation: none; opacity: 1 } .sweep, .flow { animation: none } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+
+    <g class="sans" font-size="12" font-weight="700" letter-spacing="1.4" fill="#7D8089">
+      <text x="56" y="50">WHAT'S IN THE CELL</text>
+      <text x="530" y="50">WHAT LEADMAPPER DIALS</text>
+      <text x="850" y="50">WHY</text>
+    </g>
+
+    <rect class="sweep" x="36" y="70" width="1128" height="54" rx="12" fill="url(#sweep)"/>
+
+    <!-- Rows: y = 102 + 62n -->
+    <g class="mono" font-size="17" fill="#D9D7D0">
+      <text x="56" y="103">98100 23456</text>
+      <text x="56" y="165">098100-23456</text>
+      <text x="56" y="227">9.18100E+11</text>
+      <text x="56" y="289">98100 23456 / 98100 23457</text>
+      <text x="56" y="351" fill="#E8A14B">call later</text>
+    </g>
+
+    <g stroke="#3FC495" stroke-opacity=".55" stroke-width="2" fill="none">
+      <path class="flow" d="M390 97h110" stroke-dasharray="4 6"/>
+      <path class="flow" d="M390 159h110" stroke-dasharray="4 6"/>
+      <path class="flow" d="M390 221h110" stroke-dasharray="4 6"/>
+      <path class="flow" d="M390 283h110" stroke-dasharray="4 6"/>
+      <path class="flow" d="M390 345h110" stroke-dasharray="4 6" stroke="#E8A14B"/>
+    </g>
+
+    <g class="o1">
+      <rect x="520" y="78" width="300" height="38" rx="10" fill="#3FC495" fill-opacity=".12" stroke="#3FC495" stroke-opacity=".4"/>
+      <text x="540" y="103" class="mono" font-size="17" font-weight="700" fill="#A7F3D0">+91 98100 23456</text>
+      <text x="850" y="103" class="sans" font-size="16" fill="#B9BCC2">Your country code is added</text>
+    </g>
+    <g class="o2">
+      <rect x="520" y="140" width="300" height="38" rx="10" fill="#3FC495" fill-opacity=".12" stroke="#3FC495" stroke-opacity=".4"/>
+      <text x="540" y="165" class="mono" font-size="17" font-weight="700" fill="#A7F3D0">+91 98100 23456</text>
+      <text x="850" y="165" class="sans" font-size="16" fill="#B9BCC2">The leading 0 is dropped</text>
+    </g>
+    <g class="o3">
+      <rect x="520" y="202" width="300" height="38" rx="10" fill="#3FC495" fill-opacity=".12" stroke="#3FC495" stroke-opacity=".4"/>
+      <text x="540" y="227" class="mono" font-size="17" font-weight="700" fill="#A7F3D0">+91 81000 23456</text>
+      <text x="850" y="227" class="sans" font-size="16" fill="#B9BCC2">Excel's 9.18E+11 is read in full</text>
+    </g>
+    <g class="o4">
+      <rect x="520" y="264" width="300" height="38" rx="10" fill="#3FC495" fill-opacity=".12" stroke="#3FC495" stroke-opacity=".4"/>
+      <text x="540" y="289" class="mono" font-size="17" font-weight="700" fill="#A7F3D0">+91 98100 23456</text>
+      <text x="850" y="289" class="sans" font-size="16" fill="#B9BCC2">Two numbers? The first is used</text>
+    </g>
+    <g class="o5">
+      <rect x="520" y="326" width="300" height="38" rx="10" fill="#E8A14B" fill-opacity=".12" stroke="#E8A14B" stroke-opacity=".45"/>
+      <text x="540" y="351" class="sans" font-size="16" font-weight="700" fill="#F5C98A">No valid number</text>
+      <text x="850" y="351" class="sans" font-size="16" fill="#B9BCC2">Flagged for you, never guessed</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="419" rx="24" fill="none" stroke="#F5F4EF" stroke-opacity=".08"/>
+</svg>
